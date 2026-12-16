@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Cardiología aguda (guardia)</title>
+  <link>https://osquir99.github.io/pod-cardio-q4m7z/</link>
+  <language>es-es</language>
+  <description>Un episodio por tema de cardiología aguda para la guardia: parada, infarto, insuficiencia cardiaca, shock, arritmias y demás urgencias. Dosis, guías y manejo práctico. Uso docente personal.</description>
+  <itunes:author>Cardio · uso personal</itunes:author>
+  <itunes:summary>Un episodio por tema de cardiología aguda para la guardia: parada, infarto, insuficiencia cardiaca, shock, arritmias y demás urgencias. Dosis, guías y manejo práctico. Uso docente personal.</itunes:summary>
+  <itunes:image href="https://osquir99.github.io/pod-cardio-q4m7z/portada-agudos.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>serial</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+  <item>
+   <title>35. Fallo del ventrículo derecho e hipertensión pulmonar descompensada</title>
+   <description>Fallo del ventrículo derecho e hipertensión pulmonar descompensada</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-35.mp3" length="6928269" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-35</guid>
+   <pubDate>Wed, 16 Dec 2026 05:35:00 +0000</pubDate>
+   <itunes:duration>1732</itunes:duration>
+   <itunes:episode>35</itunes:episode>
+  </item>
+  <item>
+   <title>34. Emergencias hipertensivas</title>
+   <description>Emergencias hipertensivas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-34.mp3" length="6049485" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-34</guid>
+   <pubDate>Tue, 15 Dec 2026 05:34:00 +0000</pubDate>
+   <itunes:duration>1512</itunes:duration>
+   <itunes:episode>34</itunes:episode>
+  </item>
+  <item>
+   <title>33. Endocarditis en urgencias: diagnóstico, antibióticos y cirugía urgente</title>
+   <description>Endocarditis en urgencias: diagnóstico, antibióticos y cirugía urgente</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-33.mp3" length="4777101" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-33</guid>
+   <pubDate>Mon, 14 Dec 2026 05:33:00 +0000</pubDate>
+   <itunes:duration>1194</itunes:duration>
+   <itunes:episode>33</itunes:episode>
+  </item>
+  <item>
+   <title>32. Miocarditis aguda</title>
+   <description>Miocarditis aguda</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-32.mp3" length="6022221" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-32</guid>
+   <pubDate>Sat, 12 Dec 2026 05:32:00 +0000</pubDate>
+   <itunes:duration>1505</itunes:duration>
+   <itunes:episode>32</itunes:episode>
+  </item>
+  <item>
+   <title>31. Pericarditis aguda y taponamiento</title>
+   <description>Pericarditis aguda y taponamiento</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-31.mp3" length="4871661" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-31</guid>
+   <pubDate>Fri, 11 Dec 2026 05:31:00 +0000</pubDate>
+   <itunes:duration>1217</itunes:duration>
+   <itunes:episode>31</itunes:episode>
+  </item>
+  <item>
+   <title>30. Síndrome aórtico agudo</title>
+   <description>Síndrome aórtico agudo</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-30.mp3" length="3688749" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-30</guid>
+   <pubDate>Thu, 10 Dec 2026 05:30:00 +0000</pubDate>
+   <itunes:duration>922</itunes:duration>
+   <itunes:episode>30</itunes:episode>
+  </item>
+  <item>
+   <title>29. Tromboembolismo pulmonar II: anticoagulación, fibrinólisis y tratamientos avanzados</title>
+   <description>Tromboembolismo pulmonar II: anticoagulación, fibrinólisis y tratamientos avanzados</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-29.mp3" length="5089389" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-29</guid>
+   <pubDate>Wed, 09 Dec 2026 05:29:00 +0000</pubDate>
+   <itunes:duration>1272</itunes:duration>
+   <itunes:episode>29</itunes:episode>
+  </item>
+  <item>
+   <title>28. Tromboembolismo pulmonar I: diagnóstico y estratificación</title>
+   <description>Tromboembolismo pulmonar I: diagnóstico y estratificación</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-28.mp3" length="3230829" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-28</guid>
+   <pubDate>Tue, 08 Dec 2026 05:28:00 +0000</pubDate>
+   <itunes:duration>807</itunes:duration>
+   <itunes:episode>28</itunes:episode>
+  </item>
+  <item>
+   <title>27. Síncope en urgencias</title>
+   <description>Síncope en urgencias</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-27.mp3" length="3346605" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-27</guid>
+   <pubDate>Mon, 07 Dec 2026 05:27:00 +0000</pubDate>
+   <itunes:duration>836</itunes:duration>
+   <itunes:episode>27</itunes:episode>
+  </item>
+  <item>
+   <title>26. El paciente con dispositivo: descargas del desfibrilador, imán y disfunciones</title>
+   <description>El paciente con dispositivo: descargas del desfibrilador, imán y disfunciones</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-26.mp3" length="3246669" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-26</guid>
+   <pubDate>Sun, 06 Dec 2026 05:26:00 +0000</pubDate>
+   <itunes:duration>811</itunes:duration>
+   <itunes:episode>26</itunes:episode>
+  </item>
+  <item>
+   <title>25. Bradicardias y bloqueos: atropina, isoprenalina y marcapasos transitorio</title>
+   <description>Bradicardias y bloqueos: atropina, isoprenalina y marcapasos transitorio</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-25.mp3" length="3333645" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-25</guid>
+   <pubDate>Sat, 05 Dec 2026 05:25:00 +0000</pubDate>
+   <itunes:duration>833</itunes:duration>
+   <itunes:episode>25</itunes:episode>
+  </item>
+  <item>
+   <title>24. Fibrilación auricular en urgencias II: cardioversión eléctrica y farmacológica</title>
+   <description>Fibrilación auricular en urgencias II: cardioversión eléctrica y farmacológica</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-24.mp3" length="3424173" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-24</guid>
+   <pubDate>Fri, 04 Dec 2026 05:24:00 +0000</pubDate>
+   <itunes:duration>855</itunes:duration>
+   <itunes:episode>24</itunes:episode>
+  </item>
+  <item>
+   <title>23. Fibrilación auricular en urgencias I: frecuencia, ritmo y anticoagulación</title>
+   <description>Fibrilación auricular en urgencias I: frecuencia, ritmo y anticoagulación</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-23.mp3" length="3379437" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-23</guid>
+   <pubDate>Thu, 03 Dec 2026 05:23:00 +0000</pubDate>
+   <itunes:duration>844</itunes:duration>
+   <itunes:episode>23</itunes:episode>
+  </item>
+  <item>
+   <title>22. Tormenta arrítmica y prevención de la muerte súbita en el ingreso</title>
+   <description>Tormenta arrítmica y prevención de la muerte súbita en el ingreso</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-22.mp3" length="3278253" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-22</guid>
+   <pubDate>Wed, 02 Dec 2026 05:22:00 +0000</pubDate>
+   <itunes:duration>819</itunes:duration>
+   <itunes:episode>22</itunes:episode>
+  </item>
+  <item>
+   <title>21. Taquicardias de QRS ancho y taquicardia ventricular</title>
+   <description>Taquicardias de QRS ancho y taquicardia ventricular</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-21.mp3" length="2764461" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-21</guid>
+   <pubDate>Tue, 01 Dec 2026 05:21:00 +0000</pubDate>
+   <itunes:duration>691</itunes:duration>
+   <itunes:episode>21</itunes:episode>
+  </item>
+  <item>
+   <title>20. Taquicardias de QRS estrecho</title>
+   <description>Taquicardias de QRS estrecho</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-20.mp3" length="2686701" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-20</guid>
+   <pubDate>Mon, 30 Nov 2026 05:20:00 +0000</pubDate>
+   <itunes:duration>671</itunes:duration>
+   <itunes:episode>20</itunes:episode>
+  </item>
+  <item>
+   <title>19. Valvulopatías descompensadas en urgencias</title>
+   <description>Valvulopatías descompensadas en urgencias</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-19.mp3" length="3205773" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-19</guid>
+   <pubDate>Sun, 29 Nov 2026 05:19:00 +0000</pubDate>
+   <itunes:duration>801</itunes:duration>
+   <itunes:episode>19</itunes:episode>
+  </item>
+  <item>
+   <title>18. Shock cardiogénico III: soporte circulatorio mecánico</title>
+   <description>Shock cardiogénico III: soporte circulatorio mecánico</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-18.mp3" length="2770509" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-18</guid>
+   <pubDate>Fri, 27 Nov 2026 05:18:00 +0000</pubDate>
+   <itunes:duration>692</itunes:duration>
+   <itunes:episode>18</itunes:episode>
+  </item>
+  <item>
+   <title>17. Shock cardiogénico II: vasopresores e inotrópicos, dosis y elección</title>
+   <description>Shock cardiogénico II: vasopresores e inotrópicos, dosis y elección</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-17.mp3" length="2809869" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-17</guid>
+   <pubDate>Thu, 26 Nov 2026 05:17:00 +0000</pubDate>
+   <itunes:duration>702</itunes:duration>
+   <itunes:episode>17</itunes:episode>
+  </item>
+  <item>
+   <title>16. Shock cardiogénico I: reconocerlo, clasificarlo y monitorizarlo</title>
+   <description>Shock cardiogénico I: reconocerlo, clasificarlo y monitorizarlo</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-16.mp3" length="3728877" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-16</guid>
+   <pubDate>Wed, 25 Nov 2026 05:16:00 +0000</pubDate>
+   <itunes:duration>932</itunes:duration>
+   <itunes:episode>16</itunes:episode>
+  </item>
+  <item>
+   <title>15. Insuficiencia cardiaca aguda III: edema agudo de pulmón, vasodilatadores y ventilación no invasiva</title>
+   <description>Insuficiencia cardiaca aguda III: edema agudo de pulmón, vasodilatadores y ventilación no invasiva</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-15.mp3" length="3371373" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-15</guid>
+   <pubDate>Tue, 24 Nov 2026 05:15:00 +0000</pubDate>
+   <itunes:duration>842</itunes:duration>
+   <itunes:episode>15</itunes:episode>
+  </item>
+  <item>
+   <title>14. Insuficiencia cardiaca aguda II: diuréticos, dosis y resistencia</title>
+   <description>Insuficiencia cardiaca aguda II: diuréticos, dosis y resistencia</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-14.mp3" length="3142413" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-14</guid>
+   <pubDate>Mon, 23 Nov 2026 05:14:00 +0000</pubDate>
+   <itunes:duration>785</itunes:duration>
+   <itunes:episode>14</itunes:episode>
+  </item>
+  <item>
+   <title>13. Insuficiencia cardiaca aguda I: diagnóstico, perfiles y primeras horas</title>
+   <description>Insuficiencia cardiaca aguda I: diagnóstico, perfiles y primeras horas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-13.mp3" length="3856077" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-13</guid>
+   <pubDate>Sun, 22 Nov 2026 05:13:00 +0000</pubDate>
+   <itunes:duration>963</itunes:duration>
+   <itunes:episode>13</itunes:episode>
+  </item>
+  <item>
+   <title>12. Tras el síndrome coronario agudo: tratamiento al alta y duración de la doble antiagregación</title>
+   <description>Tras el síndrome coronario agudo: tratamiento al alta y duración de la doble antiagregación</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-12.mp3" length="2512461" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-12</guid>
+   <pubDate>Sat, 21 Nov 2026 05:12:00 +0000</pubDate>
+   <itunes:duration>628</itunes:duration>
+   <itunes:episode>12</itunes:episode>
+  </item>
+  <item>
+   <title>11. Complicaciones del infarto: mecánicas, eléctricas y pericárdicas</title>
+   <description>Complicaciones del infarto: mecánicas, eléctricas y pericárdicas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-11.mp3" length="2602605" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-11</guid>
+   <pubDate>Fri, 20 Nov 2026 05:11:00 +0000</pubDate>
+   <itunes:duration>650</itunes:duration>
+   <itunes:episode>11</itunes:episode>
+  </item>
+  <item>
+   <title>10. Situaciones especiales: MINOCA, disección coronaria, ancianos, riñón y sangrado</title>
+   <description>Situaciones especiales: MINOCA, disección coronaria, ancianos, riñón y sangrado</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-10.mp3" length="2619021" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-10</guid>
+   <pubDate>Thu, 19 Nov 2026 05:10:00 +0000</pubDate>
+   <itunes:duration>654</itunes:duration>
+   <itunes:episode>10</itunes:episode>
+  </item>
+  <item>
+   <title>09. Síndrome coronario sin elevación del ST: riesgo y momento del cateterismo</title>
+   <description>Síndrome coronario sin elevación del ST: riesgo y momento del cateterismo</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-09.mp3" length="2732205" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-09</guid>
+   <pubDate>Wed, 18 Nov 2026 05:09:00 +0000</pubDate>
+   <itunes:duration>682</itunes:duration>
+   <itunes:episode>9</itunes:episode>
+  </item>
+  <item>
+   <title>08. Síndrome coronario agudo: antiagregación y anticoagulación en la fase aguda</title>
+   <description>Síndrome coronario agudo: antiagregación y anticoagulación en la fase aguda</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-08.mp3" length="2833965" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-08</guid>
+   <pubDate>Tue, 17 Nov 2026 05:08:00 +0000</pubDate>
+   <itunes:duration>708</itunes:duration>
+   <itunes:episode>8</itunes:episode>
+  </item>
+  <item>
+   <title>07. Infarto con elevación del ST II: angioplastia primaria, fibrinólisis y tiempos</title>
+   <description>Infarto con elevación del ST II: angioplastia primaria, fibrinólisis y tiempos</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-07.mp3" length="3740061" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-07</guid>
+   <pubDate>Mon, 16 Nov 2026 05:07:00 +0000</pubDate>
+   <itunes:duration>623</itunes:duration>
+   <itunes:episode>7</itunes:episode>
+  </item>
+  <item>
+   <title>06. Infarto con elevación del ST I: diagnóstico, equivalentes y código infarto</title>
+   <description>Infarto con elevación del ST I: diagnóstico, equivalentes y código infarto</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-06.mp3" length="2430189" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-06</guid>
+   <pubDate>Sun, 15 Nov 2026 05:06:00 +0000</pubDate>
+   <itunes:duration>607</itunes:duration>
+   <itunes:episode>6</itunes:episode>
+  </item>
+  <item>
+   <title>05. Dolor torácico en urgencias: troponina ultrasensible y algoritmos de 0/1 y 0/2 horas</title>
+   <description>Dolor torácico en urgencias: troponina ultrasensible y algoritmos de 0/1 y 0/2 horas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-05.mp3" length="2421453" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-05</guid>
+   <pubDate>Sat, 14 Nov 2026 05:05:00 +0000</pubDate>
+   <itunes:duration>605</itunes:duration>
+   <itunes:episode>5</itunes:episode>
+  </item>
+  <item>
+   <title>04. Cuidados tras la parada: coronariografía, temperatura y pronóstico</title>
+   <description>Cuidados tras la parada: coronariografía, temperatura y pronóstico</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-04.mp3" length="2195085" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-04</guid>
+   <pubDate>Fri, 13 Nov 2026 05:04:00 +0000</pubDate>
+   <itunes:duration>548</itunes:duration>
+   <itunes:episode>4</itunes:episode>
+  </item>
+  <item>
+   <title>03. Parada cardiaca II: causas reversibles, eco en la parada y circunstancias especiales</title>
+   <description>Parada cardiaca II: causas reversibles, eco en la parada y circunstancias especiales</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-03.mp3" length="2354445" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-03</guid>
+   <pubDate>Thu, 12 Nov 2026 05:03:00 +0000</pubDate>
+   <itunes:duration>588</itunes:duration>
+   <itunes:episode>3</itunes:episode>
+  </item>
+  <item>
+   <title>02. Parada cardiaca I: soporte vital avanzado del adulto</title>
+   <description>Parada cardiaca I: soporte vital avanzado del adulto</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-02.mp3" length="2394093" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-02</guid>
+   <pubDate>Wed, 11 Nov 2026 05:02:00 +0000</pubDate>
+   <itunes:duration>598</itunes:duration>
+   <itunes:episode>2</itunes:episode>
+  </item>
+  <item>
+   <title>01. La llamada de urgencias: valoración inicial del paciente cardiológico agudo</title>
+   <description>La llamada de urgencias: valoración inicial del paciente cardiológico agudo</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/agudos-01.mp3" length="3137325" type="audio/mpeg"/>
+   <guid isPermaLink="false">agudos-01</guid>
+   <pubDate>Tue, 10 Nov 2026 05:01:00 +0000</pubDate>
+   <itunes:duration>784</itunes:duration>
+   <itunes:episode>1</itunes:episode>
+  </item>
+ </channel>
+</rss>

@@ -1,0 +1,566 @@
+{
+ "agudos": [
+  {
+   "n": 1,
+   "t": "La llamada de urgencias: valoración inicial del paciente cardiológico agudo",
+   "f": "10/11/2026",
+   "file": "agudos-01.mp3",
+   "bytes": 3137325,
+   "sec": 784
+  },
+  {
+   "n": 2,
+   "t": "Parada cardiaca I: soporte vital avanzado del adulto",
+   "f": "11/11/2026",
+   "file": "agudos-02.mp3",
+   "bytes": 2394093,
+   "sec": 598
+  },
+  {
+   "n": 3,
+   "t": "Parada cardiaca II: causas reversibles, eco en la parada y circunstancias especiales",
+   "f": "12/11/2026",
+   "file": "agudos-03.mp3",
+   "bytes": 2354445,
+   "sec": 588
+  },
+  {
+   "n": 4,
+   "t": "Cuidados tras la parada: coronariografía, temperatura y pronóstico",
+   "f": "13/11/2026",
+   "file": "agudos-04.mp3",
+   "bytes": 2195085,
+   "sec": 548
+  },
+  {
+   "n": 5,
+   "t": "Dolor torácico en urgencias: troponina ultrasensible y algoritmos de 0/1 y 0/2 horas",
+   "f": "14/11/2026",
+   "file": "agudos-05.mp3",
+   "bytes": 2421453,
+   "sec": 605
+  },
+  {
+   "n": 6,
+   "t": "Infarto con elevación del ST I: diagnóstico, equivalentes y código infarto",
+   "f": "15/11/2026",
+   "file": "agudos-06.mp3",
+   "bytes": 2430189,
+   "sec": 607
+  },
+  {
+   "n": 7,
+   "t": "Infarto con elevación del ST II: angioplastia primaria, fibrinólisis y tiempos",
+   "f": "16/11/2026",
+   "file": "agudos-07.mp3",
+   "bytes": 3740061,
+   "sec": 623
+  },
+  {
+   "n": 8,
+   "t": "Síndrome coronario agudo: antiagregación y anticoagulación en la fase aguda",
+   "f": "17/11/2026",
+   "file": "agudos-08.mp3",
+   "bytes": 2833965,
+   "sec": 708
+  },
+  {
+   "n": 9,
+   "t": "Síndrome coronario sin elevación del ST: riesgo y momento del cateterismo",
+   "f": "18/11/2026",
+   "file": "agudos-09.mp3",
+   "bytes": 2732205,
+   "sec": 682
+  },
+  {
+   "n": 10,
+   "t": "Situaciones especiales: MINOCA, disección coronaria, ancianos, riñón y sangrado",
+   "f": "19/11/2026",
+   "file": "agudos-10.mp3",
+   "bytes": 2619021,
+   "sec": 654
+  },
+  {
+   "n": 11,
+   "t": "Complicaciones del infarto: mecánicas, eléctricas y pericárdicas",
+   "f": "20/11/2026",
+   "file": "agudos-11.mp3",
+   "bytes": 2602605,
+   "sec": 650
+  },
+  {
+   "n": 12,
+   "t": "Tras el síndrome coronario agudo: tratamiento al alta y duración de la doble antiagregación",
+   "f": "21/11/2026",
+   "file": "agudos-12.mp3",
+   "bytes": 2512461,
+   "sec": 628
+  },
+  {
+   "n": 13,
+   "t": "Insuficiencia cardiaca aguda I: diagnóstico, perfiles y primeras horas",
+   "f": "22/11/2026",
+   "file": "agudos-13.mp3",
+   "bytes": 3856077,
+   "sec": 963
+  },
+  {
+   "n": 14,
+   "t": "Insuficiencia cardiaca aguda II: diuréticos, dosis y resistencia",
+   "f": "23/11/2026",
+   "file": "agudos-14.mp3",
+   "bytes": 3142413,
+   "sec": 785
+  },
+  {
+   "n": 15,
+   "t": "Insuficiencia cardiaca aguda III: edema agudo de pulmón, vasodilatadores y ventilación no invasiva",
+   "f": "24/11/2026",
+   "file": "agudos-15.mp3",
+   "bytes": 3371373,
+   "sec": 842
+  },
+  {
+   "n": 16,
+   "t": "Shock cardiogénico I: reconocerlo, clasificarlo y monitorizarlo",
+   "f": "25/11/2026",
+   "file": "agudos-16.mp3",
+   "bytes": 3728877,
+   "sec": 932
+  },
+  {
+   "n": 17,
+   "t": "Shock cardiogénico II: vasopresores e inotrópicos, dosis y elección",
+   "f": "26/11/2026",
+   "file": "agudos-17.mp3",
+   "bytes": 2809869,
+   "sec": 702
+  },
+  {
+   "n": 18,
+   "t": "Shock cardiogénico III: soporte circulatorio mecánico",
+   "f": "27/11/2026",
+   "file": "agudos-18.mp3",
+   "bytes": 2770509,
+   "sec": 692
+  },
+  {
+   "n": 19,
+   "t": "Valvulopatías descompensadas en urgencias",
+   "f": "29/11/2026",
+   "file": "agudos-19.mp3",
+   "bytes": 3205773,
+   "sec": 801
+  },
+  {
+   "n": 20,
+   "t": "Taquicardias de QRS estrecho",
+   "f": "30/11/2026",
+   "file": "agudos-20.mp3",
+   "bytes": 2686701,
+   "sec": 671
+  },
+  {
+   "n": 21,
+   "t": "Taquicardias de QRS ancho y taquicardia ventricular",
+   "f": "01/12/2026",
+   "file": "agudos-21.mp3",
+   "bytes": 2764461,
+   "sec": 691
+  },
+  {
+   "n": 22,
+   "t": "Tormenta arrítmica y prevención de la muerte súbita en el ingreso",
+   "f": "02/12/2026",
+   "file": "agudos-22.mp3",
+   "bytes": 3278253,
+   "sec": 819
+  },
+  {
+   "n": 23,
+   "t": "Fibrilación auricular en urgencias I: frecuencia, ritmo y anticoagulación",
+   "f": "03/12/2026",
+   "file": "agudos-23.mp3",
+   "bytes": 3379437,
+   "sec": 844
+  },
+  {
+   "n": 24,
+   "t": "Fibrilación auricular en urgencias II: cardioversión eléctrica y farmacológica",
+   "f": "04/12/2026",
+   "file": "agudos-24.mp3",
+   "bytes": 3424173,
+   "sec": 855
+  },
+  {
+   "n": 25,
+   "t": "Bradicardias y bloqueos: atropina, isoprenalina y marcapasos transitorio",
+   "f": "05/12/2026",
+   "file": "agudos-25.mp3",
+   "bytes": 3333645,
+   "sec": 833
+  },
+  {
+   "n": 26,
+   "t": "El paciente con dispositivo: descargas del desfibrilador, imán y disfunciones",
+   "f": "06/12/2026",
+   "file": "agudos-26.mp3",
+   "bytes": 3246669,
+   "sec": 811
+  },
+  {
+   "n": 27,
+   "t": "Síncope en urgencias",
+   "f": "07/12/2026",
+   "file": "agudos-27.mp3",
+   "bytes": 3346605,
+   "sec": 836
+  },
+  {
+   "n": 28,
+   "t": "Tromboembolismo pulmonar I: diagnóstico y estratificación",
+   "f": "08/12/2026",
+   "file": "agudos-28.mp3",
+   "bytes": 3230829,
+   "sec": 807
+  },
+  {
+   "n": 29,
+   "t": "Tromboembolismo pulmonar II: anticoagulación, fibrinólisis y tratamientos avanzados",
+   "f": "09/12/2026",
+   "file": "agudos-29.mp3",
+   "bytes": 5089389,
+   "sec": 1272
+  },
+  {
+   "n": 30,
+   "t": "Síndrome aórtico agudo",
+   "f": "10/12/2026",
+   "file": "agudos-30.mp3",
+   "bytes": 3688749,
+   "sec": 922
+  },
+  {
+   "n": 31,
+   "t": "Pericarditis aguda y taponamiento",
+   "f": "11/12/2026",
+   "file": "agudos-31.mp3",
+   "bytes": 4871661,
+   "sec": 1217
+  },
+  {
+   "n": 32,
+   "t": "Miocarditis aguda",
+   "f": "12/12/2026",
+   "file": "agudos-32.mp3",
+   "bytes": 6022221,
+   "sec": 1505
+  },
+  {
+   "n": 33,
+   "t": "Endocarditis en urgencias: diagnóstico, antibióticos y cirugía urgente",
+   "f": "14/12/2026",
+   "file": "agudos-33.mp3",
+   "bytes": 4777101,
+   "sec": 1194
+  },
+  {
+   "n": 34,
+   "t": "Emergencias hipertensivas",
+   "f": "15/12/2026",
+   "file": "agudos-34.mp3",
+   "bytes": 6049485,
+   "sec": 1512
+  },
+  {
+   "n": 35,
+   "t": "Fallo del ventrículo derecho e hipertensión pulmonar descompensada",
+   "f": "16/12/2026",
+   "file": "agudos-35.mp3",
+   "bytes": 6928269,
+   "sec": 1732
+  }
+ ],
+ "imagen": [
+  {
+   "n": 1,
+   "t": "Física del ultrasonido y artefactos",
+   "f": "07/11/2026",
+   "file": "imagen-01.mp3",
+   "bytes": 2510445,
+   "sec": 627
+  },
+  {
+   "n": 2,
+   "t": "Artefactos del Doppler, del color, del 3D, del contraste y de los dispositivos",
+   "f": "08/11/2026",
+   "file": "imagen-02.mp3",
+   "bytes": 2420685,
+   "sec": 605
+  },
+  {
+   "n": 3,
+   "t": "El estudio transtorácico completo: planos y orden",
+   "f": "09/11/2026",
+   "file": "imagen-03.mp3",
+   "bytes": 2304909,
+   "sec": 576
+  },
+  {
+   "n": 4,
+   "t": "Cuantificación del ventrículo izquierdo: tamaño, grosor, masa y geometría",
+   "f": "09/11/2026",
+   "file": "imagen-04.mp3",
+   "bytes": 2646189,
+   "sec": 661
+  },
+  {
+   "n": 5,
+   "t": "Función sistólica del ventrículo izquierdo: fracción de eyección, Simpson y alternativas",
+   "f": "09/11/2026",
+   "file": "imagen-05.mp3",
+   "bytes": 2207181,
+   "sec": 551
+  },
+  {
+   "n": 6,
+   "t": "La aurícula izquierda",
+   "f": "09/11/2026",
+   "file": "imagen-06.mp3",
+   "bytes": 2092077,
+   "sec": 522
+  },
+  {
+   "n": 7,
+   "t": "Doppler y hemodinámica I: Bernoulli, continuidad y volumen latido",
+   "f": "09/11/2026",
+   "file": "imagen-07.mp3",
+   "bytes": 1943661,
+   "sec": 485
+  },
+  {
+   "n": 8,
+   "t": "Doppler y hemodinámica II: cortocircuitos, presiones y orificios",
+   "f": "09/11/2026",
+   "file": "imagen-08.mp3",
+   "bytes": 2009997,
+   "sec": 502
+  },
+  {
+   "n": 9,
+   "t": "El informe estandarizado",
+   "f": "09/11/2026",
+   "file": "imagen-09.mp3",
+   "bytes": 1776813,
+   "sec": 444
+  },
+  {
+   "n": 10,
+   "t": "Ecografía pulmonar, diafragma y vía aérea",
+   "f": "09/11/2026",
+   "file": "imagen-10.mp3",
+   "bytes": 2650221,
+   "sec": 662
+  },
+  {
+   "n": 11,
+   "t": "Función diastólica I: fisiología y parámetros",
+   "f": "09/11/2026",
+   "file": "imagen-11.mp3",
+   "bytes": 2287725,
+   "sec": 571
+  },
+  {
+   "n": 12,
+   "t": "Función diastólica II: algoritmo de 2025 y presiones de llenado",
+   "f": "09/11/2026",
+   "file": "imagen-12.mp3",
+   "bytes": 2190861,
+   "sec": 547
+  },
+  {
+   "n": 13,
+   "t": "Insuficiencia cardiaca con fracción de eyección conservada: imagen multimodal",
+   "f": "09/11/2026",
+   "file": "imagen-13.mp3",
+   "bytes": 2134989,
+   "sec": 533
+  },
+  {
+   "n": 14,
+   "t": "Strain I: qué es, cómo se adquiere y el estándar común",
+   "f": "09/11/2026",
+   "file": "imagen-14.mp3",
+   "bytes": 2031789,
+   "sec": 507
+  },
+  {
+   "n": 15,
+   "t": "Strain II: aplicaciones clínicas",
+   "f": "09/11/2026",
+   "file": "imagen-15.mp3",
+   "bytes": 2099181,
+   "sec": 524
+  },
+  {
+   "n": 16,
+   "t": "Strain de las aurículas y del ventrículo derecho",
+   "f": "09/11/2026",
+   "file": "imagen-16.mp3",
+   "bytes": 1854861,
+   "sec": 463
+  },
+  {
+   "n": 17,
+   "t": "Ventrículo derecho: tamaño y función",
+   "f": "09/11/2026",
+   "file": "imagen-17.mp3",
+   "bytes": 1954893,
+   "sec": 488
+  },
+  {
+   "n": 18,
+   "t": "Presión pulmonar e hipertensión pulmonar por eco",
+   "f": "09/11/2026",
+   "file": "imagen-18.mp3",
+   "bytes": 1961901,
+   "sec": 490
+  },
+  {
+   "n": 21,
+   "t": "Eco de contraste",
+   "f": "09/11/2026",
+   "file": "imagen-21.mp3",
+   "bytes": 2269005,
+   "sec": 567
+  },
+  {
+   "n": 22,
+   "t": "Eco 3D",
+   "f": "09/11/2026",
+   "file": "imagen-22.mp3",
+   "bytes": 1767021,
+   "sec": 441
+  },
+  {
+   "n": 31,
+   "t": "Estenosis aórtica I: causa, medidas y grados",
+   "f": "09/11/2026",
+   "file": "imagen-31.mp3",
+   "bytes": 1558701,
+   "sec": 389
+  },
+  {
+   "n": 32,
+   "t": "Estenosis aórtica II: bajo flujo, bajo gradiente y cuándo intervenir",
+   "f": "09/11/2026",
+   "file": "imagen-32.mp3",
+   "bytes": 1915053,
+   "sec": 478
+  },
+  {
+   "n": 33,
+   "t": "Estenosis mitral, tricúspide y pulmonar",
+   "f": "09/11/2026",
+   "file": "imagen-33.mp3",
+   "bytes": 1710189,
+   "sec": 427
+  },
+  {
+   "n": 34,
+   "t": "Válvula mitral: anatomía y mecanismos",
+   "f": "09/11/2026",
+   "file": "imagen-34.mp3",
+   "bytes": 1582029,
+   "sec": 395
+  },
+  {
+   "n": 35,
+   "t": "Insuficiencia mitral: cuantificar y decidir",
+   "f": "09/11/2026",
+   "file": "imagen-35.mp3",
+   "bytes": 1689165,
+   "sec": 422
+  },
+  {
+   "n": 36,
+   "t": "Insuficiencia aórtica",
+   "f": "09/11/2026",
+   "file": "imagen-36.mp3",
+   "bytes": 1492941,
+   "sec": 373
+  },
+  {
+   "n": 37,
+   "t": "Válvula tricúspide e insuficiencia pulmonar",
+   "f": "09/11/2026",
+   "file": "imagen-37.mp3",
+   "bytes": 1781805,
+   "sec": 445
+  },
+  {
+   "n": 38,
+   "t": "Endocarditis infecciosa",
+   "f": "09/11/2026",
+   "file": "imagen-38.mp3",
+   "bytes": 1532397,
+   "sec": 383
+  },
+  {
+   "n": 39,
+   "t": "Prótesis I: normalidad, gradientes y desproporción",
+   "f": "09/11/2026",
+   "file": "imagen-39.mp3",
+   "bytes": 1671309,
+   "sec": 417
+  },
+  {
+   "n": 40,
+   "t": "Prótesis II: disfunción, trombosis y fugas",
+   "f": "09/11/2026",
+   "file": "imagen-40.mp3",
+   "bytes": 1517037,
+   "sec": 379
+  },
+  {
+   "n": 41,
+   "t": "Transesofágico I: indicaciones, técnica y planos",
+   "f": "09/11/2026",
+   "file": "imagen-41.mp3",
+   "bytes": 1543437,
+   "sec": 385
+  },
+  {
+   "n": 42,
+   "t": "Transesofágico II: 3D",
+   "f": "09/11/2026",
+   "file": "imagen-42.mp3",
+   "bytes": 1455405,
+   "sec": 363
+  },
+  {
+   "n": 48,
+   "t": "Cardiopatía isquémica I: 17 segmentos y territorios",
+   "f": "09/11/2026",
+   "file": "imagen-48.mp3",
+   "bytes": 1632525,
+   "sec": 408
+  },
+  {
+   "n": 49,
+   "t": "Cardiopatía isquémica II: infarto en el eco y complicaciones mecánicas",
+   "f": "09/11/2026",
+   "file": "imagen-49.mp3",
+   "bytes": 1880109,
+   "sec": 469
+  },
+  {
+   "n": 50,
+   "t": "Cardiopatía isquémica III: del electro a la pared y a la arteria",
+   "f": "09/11/2026",
+   "file": "imagen-50.mp3",
+   "bytes": 1303629,
+   "sec": 325
+  }
+ ]
+}

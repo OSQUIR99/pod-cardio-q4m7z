@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+ <channel>
+  <title>Imagen y ecocardiografía</title>
+  <link>https://osquir99.github.io/pod-cardio-q4m7z/</link>
+  <language>es-es</language>
+  <description>Episodios de la rotación de imagen cardiaca: del estudio básico a válvulas, transesofágico e isquemia. Uso docente personal.</description>
+  <itunes:author>Cardio · uso personal</itunes:author>
+  <itunes:summary>Episodios de la rotación de imagen cardiaca: del estudio básico a válvulas, transesofágico e isquemia. Uso docente personal.</itunes:summary>
+  <itunes:image href="https://osquir99.github.io/pod-cardio-q4m7z/portada-imagen.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>serial</itunes:type>
+  <itunes:block>Yes</itunes:block>
+  <itunes:category text="Health &amp; Fitness"><itunes:category text="Medicine"/></itunes:category>
+  <item>
+   <title>50. Cardiopatía isquémica III: del electro a la pared y a la arteria</title>
+   <description>Cardiopatía isquémica III: del electro a la pared y a la arteria</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-50.mp3" length="1303629" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-50</guid>
+   <pubDate>Mon, 09 Nov 2026 05:50:00 +0000</pubDate>
+   <itunes:duration>325</itunes:duration>
+   <itunes:episode>50</itunes:episode>
+  </item>
+  <item>
+   <title>49. Cardiopatía isquémica II: infarto en el eco y complicaciones mecánicas</title>
+   <description>Cardiopatía isquémica II: infarto en el eco y complicaciones mecánicas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-49.mp3" length="1880109" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-49</guid>
+   <pubDate>Mon, 09 Nov 2026 05:49:00 +0000</pubDate>
+   <itunes:duration>469</itunes:duration>
+   <itunes:episode>49</itunes:episode>
+  </item>
+  <item>
+   <title>48. Cardiopatía isquémica I: 17 segmentos y territorios</title>
+   <description>Cardiopatía isquémica I: 17 segmentos y territorios</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-48.mp3" length="1632525" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-48</guid>
+   <pubDate>Mon, 09 Nov 2026 05:48:00 +0000</pubDate>
+   <itunes:duration>408</itunes:duration>
+   <itunes:episode>48</itunes:episode>
+  </item>
+  <item>
+   <title>42. Transesofágico II: 3D</title>
+   <description>Transesofágico II: 3D</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-42.mp3" length="1455405" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-42</guid>
+   <pubDate>Mon, 09 Nov 2026 05:42:00 +0000</pubDate>
+   <itunes:duration>363</itunes:duration>
+   <itunes:episode>42</itunes:episode>
+  </item>
+  <item>
+   <title>41. Transesofágico I: indicaciones, técnica y planos</title>
+   <description>Transesofágico I: indicaciones, técnica y planos</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-41.mp3" length="1543437" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-41</guid>
+   <pubDate>Mon, 09 Nov 2026 05:41:00 +0000</pubDate>
+   <itunes:duration>385</itunes:duration>
+   <itunes:episode>41</itunes:episode>
+  </item>
+  <item>
+   <title>40. Prótesis II: disfunción, trombosis y fugas</title>
+   <description>Prótesis II: disfunción, trombosis y fugas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-40.mp3" length="1517037" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-40</guid>
+   <pubDate>Mon, 09 Nov 2026 05:40:00 +0000</pubDate>
+   <itunes:duration>379</itunes:duration>
+   <itunes:episode>40</itunes:episode>
+  </item>
+  <item>
+   <title>39. Prótesis I: normalidad, gradientes y desproporción</title>
+   <description>Prótesis I: normalidad, gradientes y desproporción</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-39.mp3" length="1671309" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-39</guid>
+   <pubDate>Mon, 09 Nov 2026 05:39:00 +0000</pubDate>
+   <itunes:duration>417</itunes:duration>
+   <itunes:episode>39</itunes:episode>
+  </item>
+  <item>
+   <title>38. Endocarditis infecciosa</title>
+   <description>Endocarditis infecciosa</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-38.mp3" length="1532397" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-38</guid>
+   <pubDate>Mon, 09 Nov 2026 05:38:00 +0000</pubDate>
+   <itunes:duration>383</itunes:duration>
+   <itunes:episode>38</itunes:episode>
+  </item>
+  <item>
+   <title>37. Válvula tricúspide e insuficiencia pulmonar</title>
+   <description>Válvula tricúspide e insuficiencia pulmonar</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-37.mp3" length="1781805" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-37</guid>
+   <pubDate>Mon, 09 Nov 2026 05:37:00 +0000</pubDate>
+   <itunes:duration>445</itunes:duration>
+   <itunes:episode>37</itunes:episode>
+  </item>
+  <item>
+   <title>36. Insuficiencia aórtica</title>
+   <description>Insuficiencia aórtica</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-36.mp3" length="1492941" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-36</guid>
+   <pubDate>Mon, 09 Nov 2026 05:36:00 +0000</pubDate>
+   <itunes:duration>373</itunes:duration>
+   <itunes:episode>36</itunes:episode>
+  </item>
+  <item>
+   <title>35. Insuficiencia mitral: cuantificar y decidir</title>
+   <description>Insuficiencia mitral: cuantificar y decidir</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-35.mp3" length="1689165" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-35</guid>
+   <pubDate>Mon, 09 Nov 2026 05:35:00 +0000</pubDate>
+   <itunes:duration>422</itunes:duration>
+   <itunes:episode>35</itunes:episode>
+  </item>
+  <item>
+   <title>34. Válvula mitral: anatomía y mecanismos</title>
+   <description>Válvula mitral: anatomía y mecanismos</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-34.mp3" length="1582029" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-34</guid>
+   <pubDate>Mon, 09 Nov 2026 05:34:00 +0000</pubDate>
+   <itunes:duration>395</itunes:duration>
+   <itunes:episode>34</itunes:episode>
+  </item>
+  <item>
+   <title>33. Estenosis mitral, tricúspide y pulmonar</title>
+   <description>Estenosis mitral, tricúspide y pulmonar</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-33.mp3" length="1710189" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-33</guid>
+   <pubDate>Mon, 09 Nov 2026 05:33:00 +0000</pubDate>
+   <itunes:duration>427</itunes:duration>
+   <itunes:episode>33</itunes:episode>
+  </item>
+  <item>
+   <title>32. Estenosis aórtica II: bajo flujo, bajo gradiente y cuándo intervenir</title>
+   <description>Estenosis aórtica II: bajo flujo, bajo gradiente y cuándo intervenir</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-32.mp3" length="1915053" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-32</guid>
+   <pubDate>Mon, 09 Nov 2026 05:32:00 +0000</pubDate>
+   <itunes:duration>478</itunes:duration>
+   <itunes:episode>32</itunes:episode>
+  </item>
+  <item>
+   <title>31. Estenosis aórtica I: causa, medidas y grados</title>
+   <description>Estenosis aórtica I: causa, medidas y grados</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-31.mp3" length="1558701" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-31</guid>
+   <pubDate>Mon, 09 Nov 2026 05:31:00 +0000</pubDate>
+   <itunes:duration>389</itunes:duration>
+   <itunes:episode>31</itunes:episode>
+  </item>
+  <item>
+   <title>22. Eco 3D</title>
+   <description>Eco 3D</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-22.mp3" length="1767021" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-22</guid>
+   <pubDate>Mon, 09 Nov 2026 05:22:00 +0000</pubDate>
+   <itunes:duration>441</itunes:duration>
+   <itunes:episode>22</itunes:episode>
+  </item>
+  <item>
+   <title>21. Eco de contraste</title>
+   <description>Eco de contraste</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-21.mp3" length="2269005" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-21</guid>
+   <pubDate>Mon, 09 Nov 2026 05:21:00 +0000</pubDate>
+   <itunes:duration>567</itunes:duration>
+   <itunes:episode>21</itunes:episode>
+  </item>
+  <item>
+   <title>18. Presión pulmonar e hipertensión pulmonar por eco</title>
+   <description>Presión pulmonar e hipertensión pulmonar por eco</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-18.mp3" length="1961901" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-18</guid>
+   <pubDate>Mon, 09 Nov 2026 05:18:00 +0000</pubDate>
+   <itunes:duration>490</itunes:duration>
+   <itunes:episode>18</itunes:episode>
+  </item>
+  <item>
+   <title>17. Ventrículo derecho: tamaño y función</title>
+   <description>Ventrículo derecho: tamaño y función</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-17.mp3" length="1954893" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-17</guid>
+   <pubDate>Mon, 09 Nov 2026 05:17:00 +0000</pubDate>
+   <itunes:duration>488</itunes:duration>
+   <itunes:episode>17</itunes:episode>
+  </item>
+  <item>
+   <title>16. Strain de las aurículas y del ventrículo derecho</title>
+   <description>Strain de las aurículas y del ventrículo derecho</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-16.mp3" length="1854861" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-16</guid>
+   <pubDate>Mon, 09 Nov 2026 05:16:00 +0000</pubDate>
+   <itunes:duration>463</itunes:duration>
+   <itunes:episode>16</itunes:episode>
+  </item>
+  <item>
+   <title>15. Strain II: aplicaciones clínicas</title>
+   <description>Strain II: aplicaciones clínicas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-15.mp3" length="2099181" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-15</guid>
+   <pubDate>Mon, 09 Nov 2026 05:15:00 +0000</pubDate>
+   <itunes:duration>524</itunes:duration>
+   <itunes:episode>15</itunes:episode>
+  </item>
+  <item>
+   <title>14. Strain I: qué es, cómo se adquiere y el estándar común</title>
+   <description>Strain I: qué es, cómo se adquiere y el estándar común</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-14.mp3" length="2031789" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-14</guid>
+   <pubDate>Mon, 09 Nov 2026 05:14:00 +0000</pubDate>
+   <itunes:duration>507</itunes:duration>
+   <itunes:episode>14</itunes:episode>
+  </item>
+  <item>
+   <title>13. Insuficiencia cardiaca con fracción de eyección conservada: imagen multimodal</title>
+   <description>Insuficiencia cardiaca con fracción de eyección conservada: imagen multimodal</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-13.mp3" length="2134989" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-13</guid>
+   <pubDate>Mon, 09 Nov 2026 05:13:00 +0000</pubDate>
+   <itunes:duration>533</itunes:duration>
+   <itunes:episode>13</itunes:episode>
+  </item>
+  <item>
+   <title>12. Función diastólica II: algoritmo de 2025 y presiones de llenado</title>
+   <description>Función diastólica II: algoritmo de 2025 y presiones de llenado</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-12.mp3" length="2190861" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-12</guid>
+   <pubDate>Mon, 09 Nov 2026 05:12:00 +0000</pubDate>
+   <itunes:duration>547</itunes:duration>
+   <itunes:episode>12</itunes:episode>
+  </item>
+  <item>
+   <title>11. Función diastólica I: fisiología y parámetros</title>
+   <description>Función diastólica I: fisiología y parámetros</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-11.mp3" length="2287725" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-11</guid>
+   <pubDate>Mon, 09 Nov 2026 05:11:00 +0000</pubDate>
+   <itunes:duration>571</itunes:duration>
+   <itunes:episode>11</itunes:episode>
+  </item>
+  <item>
+   <title>10. Ecografía pulmonar, diafragma y vía aérea</title>
+   <description>Ecografía pulmonar, diafragma y vía aérea</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-10.mp3" length="2650221" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-10</guid>
+   <pubDate>Mon, 09 Nov 2026 05:10:00 +0000</pubDate>
+   <itunes:duration>662</itunes:duration>
+   <itunes:episode>10</itunes:episode>
+  </item>
+  <item>
+   <title>09. El informe estandarizado</title>
+   <description>El informe estandarizado</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-09.mp3" length="1776813" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-09</guid>
+   <pubDate>Mon, 09 Nov 2026 05:09:00 +0000</pubDate>
+   <itunes:duration>444</itunes:duration>
+   <itunes:episode>9</itunes:episode>
+  </item>
+  <item>
+   <title>08. Doppler y hemodinámica II: cortocircuitos, presiones y orificios</title>
+   <description>Doppler y hemodinámica II: cortocircuitos, presiones y orificios</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-08.mp3" length="2009997" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-08</guid>
+   <pubDate>Mon, 09 Nov 2026 05:08:00 +0000</pubDate>
+   <itunes:duration>502</itunes:duration>
+   <itunes:episode>8</itunes:episode>
+  </item>
+  <item>
+   <title>07. Doppler y hemodinámica I: Bernoulli, continuidad y volumen latido</title>
+   <description>Doppler y hemodinámica I: Bernoulli, continuidad y volumen latido</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-07.mp3" length="1943661" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-07</guid>
+   <pubDate>Mon, 09 Nov 2026 05:07:00 +0000</pubDate>
+   <itunes:duration>485</itunes:duration>
+   <itunes:episode>7</itunes:episode>
+  </item>
+  <item>
+   <title>06. La aurícula izquierda</title>
+   <description>La aurícula izquierda</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-06.mp3" length="2092077" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-06</guid>
+   <pubDate>Mon, 09 Nov 2026 05:06:00 +0000</pubDate>
+   <itunes:duration>522</itunes:duration>
+   <itunes:episode>6</itunes:episode>
+  </item>
+  <item>
+   <title>05. Función sistólica del ventrículo izquierdo: fracción de eyección, Simpson y alternativas</title>
+   <description>Función sistólica del ventrículo izquierdo: fracción de eyección, Simpson y alternativas</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-05.mp3" length="2207181" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-05</guid>
+   <pubDate>Mon, 09 Nov 2026 05:05:00 +0000</pubDate>
+   <itunes:duration>551</itunes:duration>
+   <itunes:episode>5</itunes:episode>
+  </item>
+  <item>
+   <title>04. Cuantificación del ventrículo izquierdo: tamaño, grosor, masa y geometría</title>
+   <description>Cuantificación del ventrículo izquierdo: tamaño, grosor, masa y geometría</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-04.mp3" length="2646189" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-04</guid>
+   <pubDate>Mon, 09 Nov 2026 05:04:00 +0000</pubDate>
+   <itunes:duration>661</itunes:duration>
+   <itunes:episode>4</itunes:episode>
+  </item>
+  <item>
+   <title>03. El estudio transtorácico completo: planos y orden</title>
+   <description>El estudio transtorácico completo: planos y orden</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-03.mp3" length="2304909" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-03</guid>
+   <pubDate>Mon, 09 Nov 2026 05:03:00 +0000</pubDate>
+   <itunes:duration>576</itunes:duration>
+   <itunes:episode>3</itunes:episode>
+  </item>
+  <item>
+   <title>02. Artefactos del Doppler, del color, del 3D, del contraste y de los dispositivos</title>
+   <description>Artefactos del Doppler, del color, del 3D, del contraste y de los dispositivos</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-02.mp3" length="2420685" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-02</guid>
+   <pubDate>Sun, 08 Nov 2026 05:02:00 +0000</pubDate>
+   <itunes:duration>605</itunes:duration>
+   <itunes:episode>2</itunes:episode>
+  </item>
+  <item>
+   <title>01. Física del ultrasonido y artefactos</title>
+   <description>Física del ultrasonido y artefactos</description>
+   <enclosure url="https://osquir99.github.io/pod-cardio-q4m7z/ep/imagen-01.mp3" length="2510445" type="audio/mpeg"/>
+   <guid isPermaLink="false">imagen-01</guid>
+   <pubDate>Sat, 07 Nov 2026 05:01:00 +0000</pubDate>
+   <itunes:duration>627</itunes:duration>
+   <itunes:episode>1</itunes:episode>
+  </item>
+ </channel>
+</rss>
